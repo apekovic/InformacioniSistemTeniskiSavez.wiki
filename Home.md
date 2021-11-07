@@ -34,6 +34,3 @@ Urađeno za ovaj zadatak:
    * Produzetak registracije kluba 
    * Registacija kluba u okviru TSS 
 
-* dodat dijagram slucaja upotrebe:
-  * Use Case Diagram neregistrovani korisnik
-
