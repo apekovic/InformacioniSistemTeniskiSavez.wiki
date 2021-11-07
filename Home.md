@@ -1,16 +1,39 @@
 Prvi izvestaj:
 
+Andrijana Pekovic 1120/2021
+Urađeno za ovaj zadatak:
+* Analiza sistema.
+* dodat nov slučaj upotrebe za klub:
+   * 1.1.Igrac obavlja medicinski pregled.tex
+   * 1.2.Registracija igraca.tex
+   * 1.3.Igrac obnavlja clanarinu.tex
+
+* dodat dijagram slucaja upotrebe:
+   * Use Case Diagram Igrac
+
+
+
 Tamara Radovanovic 1121/2021
 
 Urađeno za ovaj zadatak:
 * Analiza sistema.
 * dodat nov slučaj upotrebe za klub:
    * Apiciranje kluba za organizaciju turnira
-   * Istupanje kluba iz TSS
+   * Istupanje kluba iz TSS 
+
+* dodat dijagram slucaja upotrebe:
+  * Use Case Diagram klub
+
+
+Luka Markovic 1118/2021
+
+Urađeno za ovaj zadatak:
+* Analiza sistema.
+* dodat nov slučaj upotrebe za klub:
+
    * Produzetak registracije kluba 
    * Registacija kluba u okviru TSS 
 
 * dodat dijagram slucaja upotrebe:
   * Use Case Diagram neregistrovani korisnik
-  * Use Case Diagram klub
 
