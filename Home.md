@@ -9,8 +9,8 @@ Urađeno za ovaj zadatak:
    * 1.3.Igrac obnavlja clanarinu.tex
 
 * dodat dijagram slučaja upotrebe:
+   * Use Case Diagram Neregistrovani Korisnik
    * Use Case Diagram Igrac
-
 
 
 Tamara Radovanovic 1121/2021
