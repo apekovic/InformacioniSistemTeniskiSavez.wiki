@@ -3,7 +3,7 @@ Prvi izvestaj:
 Andrijana Pekovic 1120/2021
 Urađeno za ovaj zadatak:
 * Analiza sistema.
-* dodat nov slučaj upotrebe za klub:
+* dodat nov slučaj upotrebe za igraca:
    * 1.1.Igrac obavlja medicinski pregled.tex
    * 1.2.Registracija igraca.tex
    * 1.3.Igrac obnavlja clanarinu.tex
@@ -33,4 +33,14 @@ Urađeno za ovaj zadatak:
 
    * Produzetak registracije kluba 
    * Registacija kluba u okviru TSS 
+
+Jelena Smiljkovic 1115/2020
+
+Urađeno za ovaj zadatak:
+* Analiza sistema.
+* dodat nov slučaj upotrebe za igraca:
+   * 1.4.Sumiran pregled rezultata po svim turnirima.tex
+   * 1.5.Sumiran pregled rezultata po turniru.tex
+   * 1.6.Pristup kalendaru turnira.tex
+   * 1.9.Promena podataka.tex
 
