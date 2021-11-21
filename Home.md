@@ -45,6 +45,45 @@ Drugi izveštaj
 
 Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
+<br>
+* Analiza sistema.
+* Dijagrami toka podataka
+* Promenjen Neregistrovani korisnik u Korisnika, prebačen i promenjen SU Igrača i dodati novi SU:
+   * 3.1.1  Registruje se kao igrač
+   * 3.1.3  Zakazuje sportski pregled 
+   * 3.1.7  Vidi obaveštenja
+   * 3.1.8  Vidi javno dostupna dokumenta
+* Promenjen Igrač i dodati SU:
+   * 3.2.1  Obnavlja članarinu
+   * 3.2.2  Prijavljuje se na turnir
+   * 3.2.3  Odjavljuje se sa turnira 
+   * 3.2.4  Vidi svoje prijavljene turnire
+* Dodati SU za Administratora:
+   * 3.6.3  Dodaje novu medicinsku ustanovu
+   * 3.6.4  Uklanja medicinsku ustanovu
+   * 3.6.5  Ažurira podatke o medicinskoj ustanovi
+* Dodat SU za Teniski Savez:
+   * 3.5.1  Objavljuje bitna dokumenta za registraciju
+* Dodati dijagrami toka podataka:
+   * Dijagram konteksta
+   * Dijagram toka podataka nivoa 0
+* Dodati dijagrami slučaja upotrebe:
+   * Use Case Diagram Korisnik
+   * Use Case Diagram Igrač
+* Dodati dijagrami aktivnosti:
+   * Registruje se kao igrač ,koji uključuje Zakazuje sportski pregled
+   * Vidi obaveštenja
+   * Vidi javno dostupna dokumenta
+   *---------------------------------
+   * Obnavlja članarinu, koji uključuje Zakazuje sportski pregled
+   * Odjavljuje se sa turnira
+   * Prijavljuje se na turnir
+   * Vidi svoje prijavljene turnire
+* Dodati BPMN dijagrami saradnje:
+   * Dodaje novu medicinsku ustanovu
+   * Uklanja medicinsku ustanovu
+   * Ažurira podatke o medicinskoj ustanovi
+
 
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
