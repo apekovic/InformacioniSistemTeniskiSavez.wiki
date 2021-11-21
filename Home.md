@@ -47,7 +47,6 @@ Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
 <br>
 * Analiza sistema.
-* Dijagrami toka podataka
 * Promenjen Neregistrovani korisnik u Korisnika, prebačen i promenjen SU Igrača i dodati novi SU:
    * 3.1.1  Registruje se kao igrač
    * 3.1.3  Zakazuje sportski pregled 
