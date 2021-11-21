@@ -1,7 +1,7 @@
 Prvi izvestaj:
 
-Andrijana Pekovic 1120/2021
-Urađeno za ovaj zadatak:
+Andrijana Pekovic 1120/2021 <br>
+Urađeno za ovaj zadatak: <br>
 * Analiza sistema.
 * dodat nov slučaj upotrebe za igrača:
    * 1.1.Igrac obavlja medicinski pregled.tex
@@ -13,8 +13,8 @@ Urađeno za ovaj zadatak:
    * Use Case Diagram Igrac
 
 
-Tamara Radovanovic 1121/2021
-Urađeno za ovaj zadatak:
+Tamara Radovanovic 1121/2021 <br>
+Urađeno za ovaj zadatak: <br>
 * Analiza sistema.
 * dodat nov slučaj upotrebe za klub:
    * Apiciranje kluba za organizaciju turnira
@@ -24,16 +24,16 @@ Urađeno za ovaj zadatak:
   * Use Case Diagram klub
 
 
-Luka Markovic 1118/2021
-Urađeno za ovaj zadatak:
+Luka Markovic 1118/2021 <br>
+Urađeno za ovaj zadatak: <br>
 * Analiza sistema.
 * dodat nov slučaj upotrebe za klub:
 
    * Produzetak registracije kluba 
    * Registacija kluba u okviru TSS 
 
-Jelena Smiljković 1115/2020
-Urađeno za ovaj zadatak:
+Jelena Smiljković 1115/2020 <br>
+Urađeno za ovaj zadatak: <br>
 * Analiza sistema.
 * dodat nov slučaj upotrebe za igrača:
    * 1.4.Sumiran pregled rezultata po svim turnirima.tex
@@ -43,17 +43,17 @@ Urađeno za ovaj zadatak:
 ------------------------------------------------------------------
 Drugi izveštaj
 
-Andrijana Pekovic 1120/2021
-Urađeno za ovaj zadatak:
+Andrijana Pekovic 1120/2021 <br>
+Urađeno za ovaj zadatak: <br>
 
-Tamara Radovanovic 1121/2021
-Urađeno za ovaj zadatak:
+Tamara Radovanovic 1121/2021 <br>
+Urađeno za ovaj zadatak: <br>
 
-Luka Markovic 1118/2021
-Urađeno za ovaj zadatak:
+Luka Markovic 1118/2021 <br>
+Urađeno za ovaj zadatak: <br>
 
-Jelena Smiljković 1115/2020
-Urađeno za ovaj zadatak:
+Jelena Smiljković 1115/2020 <br>
+Urađeno za ovaj zadatak: <br>
 * Dodati novi slučajevi upotrebe za Teniski savez:
    * 3.6.2. Objavljivanje rasporeda turnira za celu godinu
    * 3.6.3. Objavljivanje obaveštenja
