@@ -74,7 +74,6 @@ Urađeno za ovaj zadatak: <br>
    * Registruje se kao igrač ,koji uključuje Zakazuje sportski pregled
    * Vidi obaveštenja
    * Vidi javno dostupna dokumenta
-   *---------------------------------
    * Obnavlja članarinu, koji uključuje Zakazuje sportski pregled
    * Odjavljuje se sa turnira
    * Prijavljuje se na turnir
