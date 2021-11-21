@@ -83,11 +83,32 @@ Urađeno za ovaj zadatak: <br>
    * Ažurira podatke o medicinskoj ustanovi
 
 
+
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
+* Dodati novi slučajevi upotrebe za Organizatora:
+   * 3.4.1 Objavljivanje zreba
+   * 3.4.2 Dodeljivanje specijalnih pozivnica
+   * 3.4.3 Objavljivanje rezultata
+   * 3.4.4 Unos konacnih rezulatata
+   * 3.4.5 Zahtev za odlaganje turnira
+   * 3.4.6 Odustajanje organizatora od organizacije
+* Dodat Use Case Diagram za Organizatora
+* Dodat Dijagram sekvenci za Dodeljivanje specijalnih pozivnica
+* Dodati Dijagrami aktivnosti za: Unos konacnih rezulatata, Zahtev za odlaganje turnira, Odustajanje organizatora od organizacije
+
 
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
+* Dodati novi slučajevi upotrebe za Klub:
+   * 3.3.1 Produzuje registraciju
+   * 3.3.2 Azurira podatke
+* Ažurirani slučajevi upotrebe za Klub:
+   * 3.3.3 Istupa iz Teniskog Saveza
+   * 3.3.4 Aplicira za organizaciju turnira
+* Ažuriran Use Case Diagram za Klub
+* Registacija kluba u okviru TSS prebačen u Korisnk i ažuriran
+
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
