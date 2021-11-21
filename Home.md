@@ -104,4 +104,4 @@ Urađeno za ovaj zadatak: <br>
    * 3.1.6. Uvid u rezultate igrača po turnirima
    * 3.2.5. Promena ličnih podataka
 * Dodati dijagrami aktivnosti za prethodna četiri slučaja upotrebe
-* Dodati BPMN dijagrami procesa za prethodna četiri slučaja upotrebe
+* Dodati BPMN dijagrami procesa za promenu ličnih podataka.
