@@ -94,12 +94,17 @@ Urađeno za ovaj zadatak: <br>
    * 3.4.5 Zahtev za odlaganje turnira
    * 3.4.6 Odustajanje organizatora od organizacije
 * Dodat Use Case Diagram za Organizatora
+* Dodat Use Case Diagram za Administratora
 * Dodat Dijagram sekvenci za Dodeljivanje specijalnih pozivnica
 * Dodati Dijagrami aktivnosti za: Unos konacnih rezulatata, Zahtev za odlaganje turnira, Odustajanje organizatora od organizacije
 
 
+
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
+* Dodati novi slučajevi upotrebe za Klub:
+   * 3.6.1 Kreira nalog zaposlenima
+   * 3.6.2 Briše nalog zaposlenog
 * Dodati novi slučajevi upotrebe za Klub:
    * 3.3.1 Produzuje registraciju
    * 3.3.2 Azurira podatke
@@ -107,7 +112,7 @@ Urađeno za ovaj zadatak: <br>
    * 3.3.3 Istupa iz Teniskog Saveza
    * 3.3.4 Aplicira za organizaciju turnira
 * Ažuriran Use Case Diagram za Klub
-* Registacija kluba u okviru TSS prebačen u Korisnk i ažuriran
+* Registacija kluba u okviru TSS prebačen u Korisnka i ažurirana
 
 
 Jelena Smiljković 1115/2020 <br>
