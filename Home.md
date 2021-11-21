@@ -14,7 +14,6 @@ Urađeno za ovaj zadatak:
 
 
 Tamara Radovanovic 1121/2021
-
 Urađeno za ovaj zadatak:
 * Analiza sistema.
 * dodat nov slučaj upotrebe za klub:
@@ -26,7 +25,6 @@ Urađeno za ovaj zadatak:
 
 
 Luka Markovic 1118/2021
-
 Urađeno za ovaj zadatak:
 * Analiza sistema.
 * dodat nov slučaj upotrebe za klub:
@@ -35,7 +33,6 @@ Urađeno za ovaj zadatak:
    * Registacija kluba u okviru TSS 
 
 Jelena Smiljković 1115/2020
-
 Urađeno za ovaj zadatak:
 * Analiza sistema.
 * dodat nov slučaj upotrebe za igrača:
@@ -43,4 +40,31 @@ Urađeno za ovaj zadatak:
    * 1.5.Sumiran pregled rezultata po turniru.tex
    * 1.6.Pristup kalendaru turnira.tex
    * 1.9.Promena podataka.tex
+------------------------------------------------------------------
+Drugi izveštaj
 
+Andrijana Pekovic 1120/2021
+Urađeno za ovaj zadatak:
+
+Tamara Radovanovic 1121/2021
+Urađeno za ovaj zadatak:
+
+Luka Markovic 1118/2021
+Urađeno za ovaj zadatak:
+
+Jelena Smiljković 1115/2020
+Urađeno za ovaj zadatak:
+* Dodati novi slučajevi upotrebe za Teniski savez:
+   * 3.6.2. Objavljivanje rasporeda turnira za celu godinu
+   * 3.6.3. Objavljivanje obaveštenja
+   * 3.6.4. Objavljivanje javno dostupnih dokumenata
+* Dodat Use Case Diagram za Teniski savez
+* Dodati dijagrami aktivnosti za sve slučajeve upotrebe za Teniski savez
+* Dodati BPMN dijagrami procesa za sve slučajeve upotrebe za Teniski savez
+* Prepravljeni slučajevi upotrebe:
+   * 3.1.4. Pristup kalendaru turnira
+   * 3.1.5. Uvid u rang liste
+   * 3.1.6. Uvid u rezultate igrača po turnirima
+   * 3.2.5. Promena ličnih podataka
+* Dodati dijagrami aktivnosti za prethodna četiri slučaja upotrebe
+* Dodati BPMN dijagrami procesa za prethodna četiri slučaja upotrebe
