@@ -113,6 +113,8 @@ Urađeno za ovaj zadatak: <br>
    * 3.3.4 Aplicira za organizaciju turnira
 * Ažuriran Use Case Diagram za Klub
 * Registacija kluba u okviru TSS prebačen u Korisnka i ažurirana
+* Dodati Dijagrami aktivnosti za klub: ažuriranje podataka, apliciranje za organizaciju turnira, produžetak registracije
+* Dodat Dijagram aktivnosti za korisnika: registracija korisnika kao klub
 
 
 Jelena Smiljković 1115/2020 <br>
