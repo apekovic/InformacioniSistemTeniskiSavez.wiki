@@ -120,9 +120,9 @@ Urađeno za ovaj zadatak: <br>
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
 * Dodati novi slučajevi upotrebe za Teniski savez:
-   * 3.6.2. Objavljivanje rasporeda turnira za celu godinu
-   * 3.6.3. Objavljivanje obaveštenja
-   * 3.6.4. Objavljivanje javno dostupnih dokumenata
+   * 3.5.2. Objavljivanje rasporeda turnira za celu godinu
+   * 3.5.3. Objavljivanje obaveštenja
+   * 3.5.4. Objavljivanje javno dostupnih dokumenata
 * Dodat Use Case Diagram za Teniski savez
 * Dodati dijagrami aktivnosti za sve slučajeve upotrebe za Teniski savez
 * Dodati BPMN dijagrami procesa za sve slučajeve upotrebe za Teniski savez
