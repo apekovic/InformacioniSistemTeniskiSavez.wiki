@@ -141,7 +141,27 @@ Treći izveštaj
 Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
 * Prepravljeni slučajevi upotrebe:
-* Prepravljeni dijagrami:
+   * 3.1.1  Registracija igrača
+   * 3.1.3  Zakazujivanje sportskog pregleda 
+   * 3.1.4  Pristupanje kalendaru turnira 
+   * 3.1.5  Uvid u rang listu
+   * 3.1.6  Uvid u rezultate igrača 
+   * 3.1.7  Uvid u obaveštenja
+   * 3.2.1  Obnavljanje članarine
+   * 3.6.3  Dodavanje nove medicinske ustanove
+   * 3.6.4  Uklanjanje medicinske ustanove
+   * 3.6.5  Ažuriranje podataka o medicinskoj ustanovi
+* Ispravljeni dijagrami toka podataka:
+   * Dijagram toka podataka nivoa 0
+* Ispravljeni use case dijagrami:
+   * Use Case Diagram Korisnik
+   * Use Case Diagram Igrač
+* Ispravljeni dijagrami aktivnosti:
+   * Registracija igrača
+   * Pristupanje kalendaru turnira 
+   * Uvid u rang listu
+   * Uvid u rezultate igrača 
+   * Obnavljanje članarine
 * Preimenovani slučajevi upotrebe
 * Analiza i pravljenje modela baze
 
