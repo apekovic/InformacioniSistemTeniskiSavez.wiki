@@ -174,6 +174,7 @@ Urađeno za ovaj zadatak: <br>
 * Prepravljeni dijagrami:
    * Dijagram sekvence - dodeljivanje specijalne pozivnice
    * Dijagram slucaja upotrebe - organizator
+* Preimenovani slučajevi upotrebe
 * Analiza i pravljenje modela baze
 
 Luka Markovic 1118/2021 <br>
@@ -183,6 +184,9 @@ Urađeno za ovaj zadatak: <br>
    * 3.3.4 Aplicira za organizaciju turnira
 * Prepravljeni dijagrami:
    * Dijagram aktivnosti - aplicira za organizaciju turnira
+*Dodati dijagrami:
+   * Dijagram slucaja upotrebe - administrator
+* Preimenovani slučajevi upotrebe
 * Analiza i pravljenje modela baze
 
 
