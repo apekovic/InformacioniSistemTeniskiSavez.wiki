@@ -151,10 +151,16 @@ Urađeno za ovaj zadatak: <br>
 * Prepravljeni dijagrami:
    * Dijagram sekvence - dodeljivanje specijalne pozivnice
    * Dijagram slucaja upotrebe - organizator
-* Analiza i 
+* Analiza i pravljenje modela baze
 
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
+* Prepravljeni slučajevi upotrebe:
+   * 3.3.3 Istupa iz Teniskog Saveza
+   * 3.3.4 Aplicira za organizaciju turnira
+* Prepravljeni dijagrami:
+   * Dijagram aktivnosti - aplicira za organizaciju turnira
+* Analiza i pravljenje modela baze
 
 
 Jelena Smiljković 1115/2020 <br>
