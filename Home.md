@@ -140,7 +140,10 @@ Treći izveštaj
 
 Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
-<br>
+* Prepravljeni slučajevi upotrebe:
+* Prepravljeni dijagrami:
+* Preimenovani slučajevi upotrebe
+* Analiza i pravljenje modela baze
 
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
@@ -165,3 +168,14 @@ Urađeno za ovaj zadatak: <br>
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
+* Prepravljene slučajevi upotrebe:
+   * 3.5.2 Objavljivanje rasporeda turnira za celu godinu 
+* Prepravljeni dijagrami:
+   * Use Case Diagram za Teniski savez
+* Dodati slučajevi upotrebe:
+   * 3.5.4 Odabir organizatora turnira
+   * 3.6.6 Validiranje kalendara turnira
+* Dodati dijagrami:
+   * BPMN dijagram procesa za Odabir organizatora turnira
+* Preimenovani slučajevi upotrebe
+* Analiza i pravljenje modela baze
