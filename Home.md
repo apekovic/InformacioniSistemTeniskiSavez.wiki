@@ -133,3 +133,29 @@ Urađeno za ovaj zadatak: <br>
    * 3.2.5. Promena ličnih podataka
 * Dodati dijagrami aktivnosti za prethodna četiri slučaja upotrebe
 * Dodati BPMN dijagrami procesa za promenu ličnih podataka.
+
+
+------------------------------------------------------------------
+Drugi izveštaj
+
+Andrijana Pekovic 1120/2021 <br>
+Urađeno za ovaj zadatak: <br>
+<br>
+
+Tamara Radovanovic 1121/2021 <br>
+Urađeno za ovaj zadatak: <br>
+* Prepravljeni slučajevi upotrebe:
+   * 3.4.1 Objavljivanje zreba
+   * 3.4.2 Dodeljivanje specijalnih pozivnica
+   * 3.4.3 Objavljivanje rezultata
+* Prepravljeni dijagrami:
+   * Dijagram sekvence - dodeljivanje specijalne pozivnice
+   * Dijagram slucaja upotrebe - organizator
+* Analiza i 
+
+Luka Markovic 1118/2021 <br>
+Urađeno za ovaj zadatak: <br>
+
+
+Jelena Smiljković 1115/2020 <br>
+Urađeno za ovaj zadatak: <br>
