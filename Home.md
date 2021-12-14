@@ -215,11 +215,12 @@ Urađeno za ovaj zadatak: <br>
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
 * Analiza i planiranje arhitekture sistema
+* Rad na dijagramu komponenti i dijagramu isporučivanja
 
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
 * Analiza i planiranje arhitekture sistema
-* Dodat dijagram komponenti
+* Rad na dijagramu komponenti i dijagramu isporučivanja
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
