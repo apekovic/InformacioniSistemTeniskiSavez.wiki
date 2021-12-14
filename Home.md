@@ -223,4 +223,5 @@ Urađeno za ovaj zadatak: <br>
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
+* Analiza i planiranje arhitekture sistema
 * Dopunjen model baze podataka
