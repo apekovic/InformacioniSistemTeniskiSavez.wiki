@@ -210,15 +210,15 @@ Urađeno za ovaj zadatak: <br>
 
 Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
-*
+* 
 
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
-*
+* 
 
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
-*
+* 
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
