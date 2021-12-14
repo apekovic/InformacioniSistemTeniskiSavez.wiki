@@ -210,7 +210,9 @@ Urađeno za ovaj zadatak: <br>
 
 Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
-* 
+* Analiza i planiranje arhitekture sistema
+* Rad na dijagramu komponenti i dijagramu isporučivanja
+* Rad na dijagramima arhitekture i njene implementacije
 
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
