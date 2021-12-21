@@ -236,16 +236,16 @@ Peti izveštaj
 Andrijana Pekovic 1120/2021 <br>
 Urađeno za ovaj zadatak: <br>
 * Izmena Use case dijagrama Igrača i Korisnika
-* Korisnički interfejs: 
-   * Korisnik: 
+* Korisnički interfejs: <br>
+   * Korisnik: <br>
       * Registracija igrača
       * Zakazivanje sportskog pregleda
       * Rang lista
       * Rezultati igrača
-   * Igrač: 
+   * Igrač: <br>
       * Obnavljanje članarine
       * Ažuriranje podataka
-   * Administrator: 
+   * Administrator: <br>
       * Početna strana
       * Lista svih MU - Uklanjanje MU
       * Dodavanje MU
@@ -255,8 +255,8 @@ Urađeno za ovaj zadatak: <br>
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
 * Korisnički interfejs za organizatora
-* Korisnički interfejs za admina
-      * zaposleni
+* Korisnički interfejs za admina<br>
+      * zaposleni <br>
       * dodaj zaposlenog
 * Rad na kalendaru
 * Rad na rang listi
