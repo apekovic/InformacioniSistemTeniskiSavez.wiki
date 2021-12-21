@@ -238,7 +238,7 @@ Urađeno za ovaj zadatak: <br>
 * Izmena Use case dijagrama Igrača i Korisnika
 * Korisnički interfejs: 
    * Korisnik: 
-      * Registracija igrača i kluba
+      * Registracija igrača
       * Zakazivanje sportskog pregleda
       * Rang lista
       * Rezultati igrača
@@ -260,11 +260,17 @@ Urađeno za ovaj zadatak: <br>
       *dodaj zaposlenog
 *Rad na kalendaru
 *Rad na rang listi
+*Registracija kluba
 
 
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
-
+*Korisnički interfejs za klub
+     *Početna stranica
+     *Obaveštenja
+     *Prijava
+*Rad na kalendaru
+*Rad na rang listi
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
