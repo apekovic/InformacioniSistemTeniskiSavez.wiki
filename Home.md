@@ -256,8 +256,8 @@ Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
 * Korisnički interfejs za organizatora
 * Korisnički interfejs za admina<br>
-      * zaposleni <br>
-      * dodaj zaposlenog
+     * zaposleni <br>
+     * dodaj zaposlenog
 * Rad na kalendaru
 * Rad na rang listi
 * Registracija kluba
