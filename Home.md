@@ -228,3 +228,37 @@ Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
 * Analiza i planiranje arhitekture sistema
 * Dopunjen model baze podataka
+
+
+--------------------------------------------------------------------
+Peti izveštaj
+
+Andrijana Pekovic 1120/2021 <br>
+Urađeno za ovaj zadatak: <br>
+* Izmena Use case dijagrama Igrača i Korisnika
+* Korisnički interfejs: 
+   * Korisnik: 
+      * Registracija igrača i kluba
+      * Zakazivanje sportskog pregleda
+      * Rang lista
+      * Rezultati igrača
+   * Igrač: 
+      * Obnavljanje članarine
+      * Ažuriranje podataka
+   * Administrator: 
+      * Početna strana
+      * Lista svih MU - Uklanjanje MU
+      * Dodavanje MU
+      * Ažuriranje MU
+
+
+Tamara Radovanovic 1121/2021 <br>
+Urađeno za ovaj zadatak: <br>
+
+
+Luka Markovic 1118/2021 <br>
+Urađeno za ovaj zadatak: <br>
+
+
+Jelena Smiljković 1115/2020 <br>
+Urađeno za ovaj zadatak: <br>
