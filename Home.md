@@ -254,23 +254,23 @@ Urađeno za ovaj zadatak: <br>
 
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
-*Korisnički interfejs za organizatora
-*Korisnički interfejs za admina
-      *zaposleni
-      *dodaj zaposlenog
-*Rad na kalendaru
-*Rad na rang listi
-*Registracija kluba
+* Korisnički interfejs za organizatora
+* Korisnički interfejs za admina
+      * zaposleni
+      * dodaj zaposlenog
+* Rad na kalendaru
+* Rad na rang listi
+* Registracija kluba
 
 
 Luka Markovic 1118/2021 <br>
 Urađeno za ovaj zadatak: <br>
-*Korisnički interfejs za klub
-     *Početna stranica
-     *Obaveštenja
-     *Prijava
-*Rad na kalendaru
-*Rad na rang listi
+* Korisnički interfejs za klub
+     * Početna stranica
+     * Obaveštenja
+     * Prijava
+* Rad na kalendaru
+* Rad na rang listi
 
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
