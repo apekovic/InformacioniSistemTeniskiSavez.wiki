@@ -254,6 +254,12 @@ Urađeno za ovaj zadatak: <br>
 
 Tamara Radovanovic 1121/2021 <br>
 Urađeno za ovaj zadatak: <br>
+*Korisnički interfejs za organizatora
+*Korisnički interfejs za admina
+      *zaposleni
+      *dodaj zaposlenog
+*Rad na kalendaru
+*Rad na rang listi
 
 
 Luka Markovic 1118/2021 <br>
