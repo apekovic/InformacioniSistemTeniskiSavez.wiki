@@ -275,3 +275,36 @@ Urađeno za ovaj zadatak: <br>
 Jelena Smiljković 1115/2020 <br>
 Urađeno za ovaj zadatak: <br>
 * Korisnički interfejs za Teniski savez
+
+
+
+--------------------------------------------------------------------
+Peti izveštaj
+
+Andrijana Pekovic 1120/2021 <br>
+Urađeno za ovaj zadatak: <br>
+* Regrupisanje i izmena Slučajeva upotrebe i dodavanje novog procesa - Registracija i izmena dijagrama
+* Dijagram konteksta, DTP nivoa 0, DTP nivoa 1 za aktivnosti neregistrovanog korisnika, aktivnosti igrača i registraciju
+* Izmena dijagrama arhitekture i dijagrama isporučivanja
+* Priprema prototipa
+
+
+Tamara Radovanovic 1121/2021 <br>
+Urađeno za ovaj zadatak: <br>
+* Izmena Slučajeva upotrebe i izmena dijagrama
+* DTP nivoa 1 za aktivnosti organizatora
+* Priprema prototipa i snimanje videa
+
+Luka Markovic 1118/2021 <br>
+Urađeno za ovaj zadatak: <br>
+* Izmena Slučajeva upotrebe i izmena dijagrama
+* DTP nivoa 1 za aktivnosti klub
+* Priprema prototipa i snimanje videa
+
+Jelena Smiljković 1115/2020 <br>
+Urađeno za ovaj zadatak: <br>
+* Izmena Slučajeva upotrebe i izmena dijagrama
+* DTP nivoa 1 za tehničko osoblje i administratora
+* Prepravka dijagrama baze podataka
+* Priprema prototipa
+
